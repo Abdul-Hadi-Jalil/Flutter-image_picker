@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:image_picker/home_screen.dart';
+import 'package:flutter_image_picker/home_screen.dart';
 
 void main() {
   runApp(const MainApp());
